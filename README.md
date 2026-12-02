@@ -57,6 +57,7 @@ I'm a developer working on **AI agent reliability, retrieval and Python backends
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/munendra-b-v-0889b6228)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MunendraRavi1)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-eight-kappa-dhwg8a1jw3.vercel.app)
 [![GitHub](https://img.shields.io/badge/GitHub-munendra07--tech-181717?style=for-the-badge&logo=github)](https://github.com/munendra07-tech)
 
